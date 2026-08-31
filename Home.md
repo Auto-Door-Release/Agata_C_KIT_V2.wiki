@@ -25,3 +25,6 @@
 
 <img alt="AgataCmain_1" src="https://github.com/user-attachments/assets/c68f6706-f66d-4d31-8d3b-7ce0fe51ebaf" />
 
+<img alt="LogoPic" src="https://github.com/user-attachments/assets/ed7208cf-977a-4b44-9aff-1557ec3f5371" />
+
+
