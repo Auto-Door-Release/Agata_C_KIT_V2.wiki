@@ -12,4 +12,3 @@
 
 ***
 
-<img width="667" height="320" alt="Agata icon" src="https://github.com/user-attachments/assets/207ab269-5b33-4470-be69-213477b68b40" />
